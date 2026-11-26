@@ -14,7 +14,7 @@
 # limitations under the License.
 
 # -----------------------------------------------------------------
-# Evolution X OTA update package
+# Aurora-AOSP OTA update package
 
 LINEAGE_TARGET_PACKAGE := $(PRODUCT_OUT)/$(LINEAGE_VERSION).zip
 
@@ -28,5 +28,5 @@ $(LINEAGE_TARGET_PACKAGE): $(INTERNAL_OTA_PACKAGE_TARGET)
 	$(hide) ./vendor/lineage/build/tasks/ascii_output.sh
 	@echo "Package Complete: $(LINEAGE_TARGET_PACKAGE)" >&2
 
-.PHONY: evolution
-evolution: $(LINEAGE_TARGET_PACKAGE) $(DEFAULT_GOAL)
+.PHONY: Aurora
+Aurora: $(LINEAGE_TARGET_PACKAGE) $(DEFAULT_GOAL)
