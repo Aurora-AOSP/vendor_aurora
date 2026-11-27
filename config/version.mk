@@ -12,9 +12,9 @@ $(error AURORA_BUILD_TYPE must be Official or Unofficial. Current value: $(AUROR
 endif
 
 ifeq ($(WITH_GMS),true)
-AURORA_VERSION := $(EVO_VERSION_BASE)
+AURORA_VERSION := $(AURORA_VERSION_BASE)
 else
-AURORA_VERSION := $(EVO_VERSION_BASE)-Vanilla
+AURORA_VERSION := $(AURORA_VERSION_BASE)-Vanilla
 endif
 
 # Internal version
